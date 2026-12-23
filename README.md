@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hai, saya Dhaer 👋
 
-<!--
-**Ald-pe/Ald-pe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa Teknologi Rekayasa Perangkat Lunak yang sedang belajar pengembangan web, pemrograman, dan security.
 
-Here are some ideas to get you started:
+## Sedang belajar dan membangun
+- Proyek 1, aplikasi catatan keuangan dengan HTML, JavaScript, dan Google Apps Script
+- Proyek 2, Sistem operasi berbasis Ubuntu yang saya custom sendiri
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Teknologi yang saya pakai
+- Bahasa: JavaScript, Dart, Shell, Python, C
+- Tools: VS Code, Git, GitHub
+
+## Hubungi saya
+- Email: aldhaerpebriyansah@gmail.com
+- LinkedIn: https://www.linkedin.com/in/aldhaer-pebriansyah-adinaputra-23830b375/
