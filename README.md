@@ -48,7 +48,7 @@ motto      : kecil tapi jalan > besar tapi belum jadi
 
 ```bash
 ./connect --github   # github.com/Ald-pe
-./connect --email    # isi emailmu di sini
+./connect --email    # aldhaerpebriyansha@gmail.com
 ```
 
 ## 📊 stats
