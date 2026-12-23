@@ -6,7 +6,7 @@
 └─$ cat about.txt
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=whoami;Web+Developer+in+training;Building+with+JavaScript+%2F+Dart;Teknologi+Rekayasa+Perangkat+Lunak+%40+Polinegri" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=whoami;Programer+in+training;Building+with+JavaScript+%2F+Dart;Teknologi+Rekayasa+Perangkat+Lunak+%40+Poliwangi" alt="Typing SVG" />
 
 </div>
 
@@ -18,7 +18,7 @@
 name       : Ald-pe
 role       : Mahasiswa TRPL (Teknologi Rekayasa Perangkat Lunak)
 status     : learning, building, shipping small things
-focus      : web development
+focus      : web development, Cybersecurity
 motto      : kecil tapi jalan > besar tapi belum jadi
 ```
 
